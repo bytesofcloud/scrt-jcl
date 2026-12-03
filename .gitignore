@@ -1,0 +1,8 @@
+# Lab CSVs contain passwords: never commit them.
+*.csv
+# Logs written by the import script and the launcher
+*-import.log
+run_import.log
+# Python
+__pycache__/
+*.pyc
